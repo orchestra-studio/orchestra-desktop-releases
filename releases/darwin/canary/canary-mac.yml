@@ -1,9 +1,9 @@
 version: 0.23.6+canary.20261204T064749Z
 files:
   - url: https://github.com/orchestra-studio/orchestra-desktop-releases/releases/download/canary.20261204T064749Z-v0.23.6/Orchestra-0.23.6-canary.20261204T064749Z-mac-arm64.zip
-    sha512: H8kdOq6ifjyigMhjHAPnwlS+vUnR/APZObWNovnDCtJODOzp3I1e7lpXi6r+wthFGVTBiSqnP98CIO+rFQc6Vg==
-    size: 929663763
+    sha512: U/Efen9GuoaIK4ibcKEu4+xwExo8MQ3Prdt1NvAT7DrCPA53m5s3djJg45l1lc/jHiwCX7zLKtxdBDNzsEJ7nQ==
+    size: 928607008
   - url: https://github.com/orchestra-studio/orchestra-desktop-releases/releases/download/canary.20261204T064749Z-v0.23.6/Orchestra-0.23.6-canary.20261204T064749Z-mac-arm64.dmg
-    sha512: J1hc3X2c7k/sbbHZAXYwtRyW5xaZM0EEsrOwlXeR9a9UI69KPQevDHYFOMpWP0cokipzQlFpqIs+dQJk8wliTA==
-    size: 896607787
-releaseDate: '2026-12-04T17:33:47.509Z'
+    sha512: piM7fD0dTeHu5KjjbUsbur9YbkBtqeB0n5I+jEAJOSkO1E6Lf8uKYZfoqPLtyY2etYS+weEgR501GHo3OxHV4w==
+    size: 894519219
+releaseDate: '2026-12-04T19:09:27.952Z'
