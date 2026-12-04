@@ -1,9 +1,9 @@
 version: 0.23.6
 files:
   - url: https://github.com/orchestra-studio/orchestra-desktop-releases/releases/download/v0.23.6/Orchestra-0.23.6-mac-arm64.zip
-    sha512: 1D4RlKWnNIyrj0xtHsLOvHfIpiRb6yRfgfYZ5kv/LgnINtgn0z4Z/LdUCyajnI/011ZVcCVQiokROL0EWI01Cg==
-    size: 918745007
+    sha512: UHrvJGievUtmoMPTclA+BDVuKJKvqpggCWZ/VIYLRr5uUEH0NV48nZ6g3uqHdOGvJF74yiFYaRX0HAOUE8U5kA==
+    size: 917796610
   - url: https://github.com/orchestra-studio/orchestra-desktop-releases/releases/download/v0.23.6/Orchestra-0.23.6-mac-arm64.dmg
-    sha512: dfPNIMDIy1bPhdXBfU0XsL3Kvrh0w6i3W9ft7PqdFhIMMoRoyGv3rO0LiuduAdqvDfTf0upS05nCmHcipi792g==
-    size: 884501121
-releaseDate: '2026-12-03T17:07:55.078Z'
+    sha512: Jq2kDutv7DZr15yCABOGkKgFv1tPx96RpsEkqa7+kMg0L95NqCujnh/9FituSGvWZ3SQtYjW5Bj3AOduZGmp0w==
+    size: 883980727
+releaseDate: '2026-12-04T08:31:27.948Z'
